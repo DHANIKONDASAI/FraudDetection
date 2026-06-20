@@ -1,0 +1,9 @@
+com\smartscamdetect\integration\ScanIntegrationTest.class
+com\smartscamdetect\service\FakeJobDetectorTest.class
+com\smartscamdetect\service\PhishingUrlDetectorTest.class
+com\smartscamdetect\service\AiExplanationEngineTest.class
+com\smartscamdetect\service\ScamMessageAnalyzerTest.class
+com\smartscamdetect\controller\AuthControllerTest.class
+com\smartscamdetect\integration\AuthIntegrationTest.class
+com\smartscamdetect\service\impl\UserServiceImplTest.class
+com\smartscamdetect\config\TestRedisConfig.class

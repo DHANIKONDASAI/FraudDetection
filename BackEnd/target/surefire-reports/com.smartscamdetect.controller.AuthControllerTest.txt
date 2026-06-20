@@ -1,0 +1,4 @@
+-------------------------------------------------------------------------------
+Test set: com.smartscamdetect.controller.AuthControllerTest
+-------------------------------------------------------------------------------
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 8.831 s -- in com.smartscamdetect.controller.AuthControllerTest

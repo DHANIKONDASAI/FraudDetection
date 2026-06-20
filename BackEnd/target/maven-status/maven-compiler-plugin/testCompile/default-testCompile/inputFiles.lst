@@ -1,0 +1,9 @@
+C:\FraudDetection\BackEnd\src\test\java\com\smartscamdetect\config\TestRedisConfig.java
+C:\FraudDetection\BackEnd\src\test\java\com\smartscamdetect\controller\AuthControllerTest.java
+C:\FraudDetection\BackEnd\src\test\java\com\smartscamdetect\integration\AuthIntegrationTest.java
+C:\FraudDetection\BackEnd\src\test\java\com\smartscamdetect\integration\ScanIntegrationTest.java
+C:\FraudDetection\BackEnd\src\test\java\com\smartscamdetect\service\AiExplanationEngineTest.java
+C:\FraudDetection\BackEnd\src\test\java\com\smartscamdetect\service\FakeJobDetectorTest.java
+C:\FraudDetection\BackEnd\src\test\java\com\smartscamdetect\service\impl\UserServiceImplTest.java
+C:\FraudDetection\BackEnd\src\test\java\com\smartscamdetect\service\PhishingUrlDetectorTest.java
+C:\FraudDetection\BackEnd\src\test\java\com\smartscamdetect\service\ScamMessageAnalyzerTest.java
